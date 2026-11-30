@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: node-agent
+  namespace: kube-system
+  labels:
+    app: node-agent
+spec:
+  template:
+    spec:
+      containers:
+        - name: agent
+          image: ghcr.io/example/node-agent:0.9.1
+          securityContext:
+            privileged: true
