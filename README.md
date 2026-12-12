@@ -16,3 +16,8 @@ A lightweight pure-Go linter and policy test suite for Kubernetes YAML manifests
 go test -v ./...
 go run ./cmd/k8s-validate testdata/bad-deployment.yaml
 ```
+
+## Additional Rules
+
+- `K8S006`: recommend `app` or `app.kubernetes.io/name` label
+- `K8S007`: recommend `resources.requests` on containers
