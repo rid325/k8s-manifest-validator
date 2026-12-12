@@ -1,0 +1,12 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legacy-worker
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: legacy-worker:latest
+          securityContext:
+            privileged: true
